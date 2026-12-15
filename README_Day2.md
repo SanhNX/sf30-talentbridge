@@ -14,6 +14,9 @@
   - Java Lead - Nimbus Software - Closed - 6 years.
 - Created an **Open Jobs** List View with a filter: Status equals Open.
 - Verified that Job Openings appear in the Account Related List.
+<img width="3456" height="1630" alt="image" src="https://github.com/user-attachments/assets/1c748071-7350-40af-b67c-3319af60d689" />
+<img width="3420" height="882" alt="image" src="https://github.com/user-attachments/assets/21234a0a-22d7-4088-a0ce-ca5c92d632f3" />
+<img width="3456" height="2478" alt="image" src="https://github.com/user-attachments/assets/d51175cc-531a-4928-b2a3-e807aaee46c7" />
 
 ### Key Learnings
 
