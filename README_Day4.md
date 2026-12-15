@@ -9,6 +9,9 @@
 - Compared candidate experience with the minimum experience required by the job.
 - Tested validation rules and verified the formula results.
 
+<img width="3452" height="1392" alt="image" src="https://github.com/user-attachments/assets/74deee25-1d61-493d-bf43-36a9a32a2c6f" />
+
+
 ### Key Learnings
 
 - **Validation Rules:** Prevent users from saving records that do not meet business requirements.
