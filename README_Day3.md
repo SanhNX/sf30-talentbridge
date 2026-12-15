@@ -13,6 +13,11 @@
 - Created three Application records linking candidates to job openings.
 - Added a Roll-Up Summary field to count applications on each Job Opening.
 
+<img width="3428" height="886" alt="image" src="https://github.com/user-attachments/assets/596a6648-2833-4c20-aed6-19afa3b4ac91" />
+<img width="3450" height="1396" alt="image" src="https://github.com/user-attachments/assets/f2b3121a-0287-49b5-9f34-f28960ceb7b0" />
+<img width="3456" height="930" alt="image" src="https://github.com/user-attachments/assets/9730047f-584a-4191-847b-e224016855c6" />
+<img width="3438" height="1416" alt="image" src="https://github.com/user-attachments/assets/52c2b0a7-2f83-427e-8ca9-5afcef141d31" />
+
 ### Key Learnings
 
 - **Junction Objects:** Used to implement many-to-many relationships between Salesforce objects.
